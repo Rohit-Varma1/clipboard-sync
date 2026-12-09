@@ -1,0 +1,3 @@
+<resources>
+ <string name="handle_accessibility_description">Draws Clipboard\'s edge handle as a trusted window, so Chrome and other apps still let sites ask for permissions while the handle is showing. When you tap a clip, it pastes it into the text box you were typing in. It looks only for that text box when the panel opens, and receives no events.</string>
+</resources>

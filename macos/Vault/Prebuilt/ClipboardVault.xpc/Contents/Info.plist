@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>ClipboardVault</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.rohitvarma.clipboard.mac.vault</string>
+	<key>CFBundleName</key>
+	<string>Clipboard Vault</string>
+	<key>CFBundlePackageType</key>
+	<string>XPC!</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>ClipboardSignerSHA1</key>
+	<string>4BB2E7990ED17E6C91606B1A12BB4AE918D17BEA</string>
+	<key>ClipboardVaultSourceHash</key>
+	<string>b565252213af248240c7a2aa02b0eac307a1920a5c4145cac4b327d823cf9843</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>XPCService</key>
+	<dict>
+		<key>JoinExistingSession</key>
+		<true/>
+		<key>RunLoopType</key>
+		<string>NSRunLoop</string>
+		<key>ServiceType</key>
+		<string>Application</string>
+	</dict>
+</dict>
+</plist>

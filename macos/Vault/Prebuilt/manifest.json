@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "architecture": "arm64",
+  "sourceSHA256": "b565252213af248240c7a2aa02b0eac307a1920a5c4145cac4b327d823cf9843",
+  "cdhash": "96193aec3ab6c81a7412f9cca60557ea26cc2893",
+  "files": {
+    "Contents/Info.plist": "bf6e7f24c51b536aa320e6a13839c22a296e34dcaaf94eb4428c4f9b4c85f83a",
+    "Contents/MacOS/ClipboardVault": "f4feb59b46bf24e228c39fd2268e4614b9f1456d9fd22d27524bbaa9f1cab145",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+  }
+}

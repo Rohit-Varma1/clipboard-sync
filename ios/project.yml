@@ -1,0 +1,94 @@
+name: Clipboard
+options:
+  bundleIdPrefix: com.rohitvarma
+  deploymentTarget: { iOS: "18.0" }
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.6"
+    CURRENT_PROJECT_VERSION: "7"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targetTemplates:
+  Core:
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: ../macos/Sources/ClipboardMac/Protocol.swift
+        group: Core
+      - path: ../macos/Sources/ClipboardMac/Images.swift
+        group: Core
+      - path: ../macos/Sources/ClipboardMac/Storage.swift
+        group: Core
+      - path: ../macos/Sources/ClipboardMac/SyncClient.swift
+        group: Core
+targets:
+  Clipboard:
+    templates: [Core]
+    type: application
+    sources: [App]
+    dependencies: [{ target: ClipboardKeyboard }, { target: ClipboardShare }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.rohitvarma.clipboard, ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon } }
+    entitlements: { path: Clipboard.entitlements, properties: { com.apple.security.application-groups: [group.com.rohitvarma.clipboard] } }
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Clipboard
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: { UIColorName: Ground }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSCameraUsageDescription: Scans the pairing code shown on your other device.
+        ITSAppUsesNonExemptEncryption: false
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+  ClipboardKeyboard:
+    templates: [Core]
+    type: app-extension
+    sources: [Keyboard]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.rohitvarma.clipboard.keyboard, APPLICATION_EXTENSION_API_ONLY: YES } }
+    entitlements: { path: ClipboardKeyboard.entitlements, properties: { com.apple.security.application-groups: [group.com.rohitvarma.clipboard] } }
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Clipboard
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes: { IsASCIICapable: false, PrefersRightToLeft: false, PrimaryLanguage: en-US, RequestsOpenAccess: true }
+  ClipboardShare:
+    templates: [Core]
+    type: app-extension
+    sources: [Share]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.rohitvarma.clipboard.share, APPLICATION_EXTENSION_API_ONLY: YES } }
+    entitlements: { path: ClipboardShare.entitlements, properties: { com.apple.security.application-groups: [group.com.rohitvarma.clipboard] } }
+    info:
+      path: Share/Info.plist
+      properties:
+        CFBundleDisplayName: Clipboard
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule: { NSExtensionActivationSupportsText: true, NSExtensionActivationSupportsWebURLWithMaxCount: 1, NSExtensionActivationSupportsImageWithMaxCount: 10 }
+  ClipboardTests:
+    platform: iOS
+    type: bundle.unit-test
+    sources: [Checks]
+    dependencies: [{ target: Clipboard }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.rohitvarma.clipboard.tests, GENERATE_INFOPLIST_FILE: YES } }
+  ClipboardUITests:
+    platform: iOS
+    type: bundle.ui-testing
+    sources: [UITests]
+    dependencies: [{ target: Clipboard }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.rohitvarma.clipboard.uitests, GENERATE_INFOPLIST_FILE: YES } }
+schemes:
+  Clipboard:
+    build: { targets: { Clipboard: all, ClipboardTests: [test], ClipboardUITests: [test] } }
+    test: { targets: [ClipboardTests, ClipboardUITests] }

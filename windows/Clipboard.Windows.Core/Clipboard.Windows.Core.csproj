@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>Clipboard.Windows.Core</AssemblyName>
+    <RootNamespace>Clipboard.Windows.Core</RootNamespace>
+    <Version>0.1.0-dev</Version>
+    <Product>Clipboard</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Clipboard.Windows.Tests" />
+  </ItemGroup>
+
+</Project>

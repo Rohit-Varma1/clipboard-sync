@@ -1,0 +1,32 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.keystore
+*.jks
+.DS_Store
+*.apk
+*.aab
+.env
+.env.*
+node_modules/
+.wrangler/
+.dev.vars
+relay/.test-state/
+relay/.private/
+
+# Local investigation notes; not part of the app source.
+/review/
+macos/.build/
+macos/dist/
+macos/.swiftpm/
+
+# Windows (.NET) build output
+windows/**/bin/
+windows/**/obj/
+windows/build/
+
+# iPhone: the project is generated from project.yml
+ios/*.xcodeproj/
+ios/build/

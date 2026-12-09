@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a2148">
+<title>Clipboard</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand"><img src="icon.svg" alt="" width="26" height="26"><span>Clipboard</span></div>
+    <div id="status" class="status" hidden><span class="dot"></span><span class="words"></span></div>
+    <button id="devicesButton" class="ghost" type="button" hidden>Devices</button>
+  </header>
+  <main id="main"><p class="loading">Opening…</p></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="loading">Clipboard needs JavaScript to unlock your clips in this browser.</p></noscript>
+</body>
+</html>

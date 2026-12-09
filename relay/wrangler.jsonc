@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rohit-clipboard-sync",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-26",
+  "workers_dev": true,
+  "assets": {"directory": "./web", "binding": "ASSETS", "html_handling": "auto-trailing-slash", "not_found_handling": "none"},
+  "r2_buckets": [{"binding": "IMAGES", "bucket_name": "rohit-clipboard-images"}],
+  "durable_objects": {"bindings": [{"name": "CLIPBOARD", "class_name": "ClipboardRoom"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["ClipboardRoom"]}],
+  "observability": {"enabled": false}
+}

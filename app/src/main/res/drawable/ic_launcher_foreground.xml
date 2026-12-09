@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Stacked "history" card peeking behind, top-right. -->
+  <path
+      android:pathData="M45,27 h28 a7,7 0 0 1 7,7 v40 a7,7 0 0 1 -7,7 h-28 a7,7 0 0 1 -7,-7 v-40 a7,7 0 0 1 7,-7 z"
+      android:fillColor="#FFFFFF"
+      android:fillAlpha="0.38"/>
+  <!-- Main clipboard board. -->
+  <path
+      android:pathData="M38,31 h28 a7,7 0 0 1 7,7 v40 a7,7 0 0 1 -7,7 h-28 a7,7 0 0 1 -7,-7 v-40 a7,7 0 0 1 7,-7 z"
+      android:fillColor="#FFFFFF"/>
+  <!-- Clip tab. -->
+  <path
+      android:pathData="M44,28 a4,4 0 0 1 4,-4 h8 a4,4 0 0 1 4,4 v3 a4,4 0 0 1 -4,4 h-8 a4,4 0 0 1 -4,-4 z"
+      android:fillColor="#6D5EF0"/>
+  <!-- Text lines. -->
+  <path
+      android:pathData="M39,46 h24 a2,2 0 0 1 0,4 h-24 a2,2 0 0 1 0,-4 z"
+      android:fillColor="#7B6CF2"/>
+  <path
+      android:pathData="M39,57 h24 a2,2 0 0 1 0,4 h-24 a2,2 0 0 1 0,-4 z"
+      android:fillColor="#A99BF3"/>
+  <path
+      android:pathData="M39,68 h15 a2,2 0 0 1 0,4 h-15 a2,2 0 0 1 0,-4 z"
+      android:fillColor="#A99BF3"/>
+</vector>

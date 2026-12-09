@@ -1,0 +1,90 @@
+{
+  "sourceSha256": "635ab9d2be67c19d63712beb6690d70e18eb38a065c868c465eaac18a197d4bd",
+  "reference": "Approved Smoked Crystal concept, 817\u00d71924",
+  "encoding": "Big-endian uint32 width, uint32 height, then opaque ARGB uint32 radiance samples",
+  "rimBounds": [
+    188,
+    223,
+    622,
+    1533
+  ],
+  "rimRadius": 52,
+  "rimSections": [
+    "left",
+    "right",
+    "top",
+    "bottom",
+    "top-left",
+    "top-right",
+    "bottom-right",
+    "bottom-left"
+  ],
+  "rimSectionRows": 1024,
+  "rimDepthSamples": 33,
+  "cardReferences": [
+    [
+      230,
+      686,
+      538,
+      328,
+      32
+    ],
+    [
+      230,
+      1039,
+      538,
+      330,
+      32
+    ],
+    [
+      230,
+      1394,
+      538,
+      323,
+      32
+    ]
+  ],
+  "cardSectionRows": 256,
+  "cardDepthSamples": 25,
+  "cardFaceGrid": [
+    32,
+    32
+  ],
+  "controlReferences": [
+    [
+      232,
+      453,
+      534,
+      96,
+      47
+    ],
+    [
+      696,
+      302,
+      69,
+      72,
+      34
+    ],
+    [
+      360,
+      580,
+      137,
+      70,
+      34
+    ],
+    [
+      234,
+      579,
+      111,
+      72,
+      35
+    ]
+  ],
+  "controlSectionRows": 128,
+  "controlDepthSamples": 9,
+  "controlFaceGrid": [
+    32,
+    32
+  ],
+  "foregroundExclusion": "Concept edge handle and top grab bar are excluded from rim samples; pin glyph regions are interpolated from neighboring material. Face grids estimate background radiance using local brightness quantiles, with native text and controls drawn separately."
+}

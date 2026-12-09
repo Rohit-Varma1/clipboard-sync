@@ -1,0 +1,12 @@
+<resources>
+ <style name="Theme.Clipboard.PanelHost" parent="android:style/Theme.Translucent.NoTitleBar">
+  <!-- The host stays alive for Home dismissal, but must not paint moving system-bar strips. -->
+  <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+  <item name="android:statusBarColor">@android:color/transparent</item>
+  <item name="android:navigationBarColor">@android:color/transparent</item>
+  <item name="android:navigationBarDividerColor">@android:color/transparent</item>
+  <item name="android:enforceStatusBarContrast">false</item>
+  <item name="android:enforceNavigationBarContrast">false</item>
+  <item name="android:windowAnimationStyle">@null</item>
+ </style>
+</resources>

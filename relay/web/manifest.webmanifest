@@ -1,0 +1,9 @@
+{
+  "name": "Clipboard",
+  "short_name": "Clipboard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2a2148",
+  "theme_color": "#2a2148",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

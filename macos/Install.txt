@@ -1,0 +1,28 @@
+Clipboard for Mac
+
+Requires macOS 15 or later. The arm64 download is for Apple Silicon Macs.
+
+1. Quit Clipboard if it is already running in the menu bar.
+2. Drag Clipboard into Applications.
+3. Open the installed Clipboard app, then eject this disk image.
+4. On a paired phone, choose Across your devices > Add a device, copy its
+   pairing code, and join from Clipboard on your Mac.
+
+Pairing is a one-time step. App updates retain your history, settings and
+pairing. The first update to this version may ask for Keychain access once:
+choose Always Allow for Clipboard Vault to read Clipboard's saved pairing.
+Ordinary app updates retain this helper unchanged to preserve that approval.
+Leave the app running for sync, or enable Open at login in its Settings.
+
+This development build uses a local signing certificate and is not Apple
+notarized. macOS may require explicit approval before opening it. No system
+security settings are changed by this installer.
+
+Text, static images and shared pins sync through your existing encrypted
+device group. Images support up to 8 MiB and 32 million pixels; PNG/JPEG
+preserve their original bytes and TIFF screenshots become lossless PNG.
+Files and folders do not sync. Pause sync or choose Pins only when you want
+ordinary copies to stay on this device.
+
+Releases and checksums:
+https://rohit-downloads.pages.dev/clipboard-release-notes.html

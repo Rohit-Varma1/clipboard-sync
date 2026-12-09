@@ -1,0 +1,27 @@
+{
+  "note": "Synthetic test data and fixed test-only key/nonces. Never use these in production.",
+  "key": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "group": "00000000-0000-4000-8000-000000000001",
+  "image": {
+    "blob": "00000000-0000-4000-8000-000000000002",
+    "mime": "image/png",
+    "size": 103,
+    "sha256": "6400ea0c81b78345d1f991ada771cc30a8c3cf0a3e47df7a175a8af84bfc662f",
+    "width": 4,
+    "height": 3
+  },
+  "png": "iVBORw0KGgoAAAANSUhEUgAAAAQAAAADCAYAAAC09K7GAAAALklEQVR4nA3KMREAMAgAsbeGlwrhEIEhFlzRn7IE6Az6Skfh9cXrLB2FdaxDRz82dxlF2U9OBAAAAABJRU5ErkJggg",
+  "encrypted": "AAECAwQFBgcICQoLzlKYXMjv2BGNQZeG-KE8P4PWhzDwe19_MGHlhR3d9BzHEK78gYhW2SDc4-BCtjk43lFgPO1QNNDeh6s4Dr8kcUI4LnYpm2GA6ZFBQvIKe0R7zfZUAXoWsbKzmsx48LnEjrYdSOYhSqMHCca2DYuKE6IYZxKXesY",
+  "envelope": {
+    "v": 2,
+    "group": "00000000-0000-4000-8000-000000000001",
+    "id": "00000000-0000-4000-8000-000000000003",
+    "origin": "00000000-0000-4000-8000-000000000004",
+    "clip": "00000000-0000-4000-8000-000000000005",
+    "kind": "copy",
+    "clock": 11,
+    "blob": "00000000-0000-4000-8000-000000000002",
+    "nonce": "EBESExQVFhcYGRob",
+    "data": "BtzsczG9GInoVyQ_YRgENvVqbEd2ozDUx5-LHyohJr5yxXVqmMcJilwM6XPo9Hx5MYZlQ9O7acKMLgocw6eUWyjMDxN5kzMEXbAYzujx2I4NiaKdVq1gGKzSTXaD4cEvXm4j19XPVOEAbvNfTg676DDo0hfYjNXdxZa60UqE2iG_9fAWRoeg0xSPt7GL8XdLmkdZO2_g-oHKtX26vZaOGPS2ty69m_eRmkF0j6ZcB3WIWoGWihjVAsaX1HyQo915WP5xbYye-4baIIMSfjBj_uHDZyxVlH3ZF1bibiDEznzzzZAU2D_PEfA"
+  }
+}

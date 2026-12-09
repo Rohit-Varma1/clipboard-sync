@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>Clipboard.Windows.Tests</AssemblyName>
+    <RootNamespace>Clipboard.Windows.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Clipboard.Windows.Core/Clipboard.Windows.Core.csproj" />
+    <None Include="../../test-fixtures/image-wire.json" Link="image-wire.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../test-fixtures/web-envelopes.json" Link="web-envelopes.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
